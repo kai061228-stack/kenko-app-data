@@ -1,6 +1,6 @@
 {
-  "baseDate": "2026-10-26",
-  "baseIndex": 2,
+  "baseDate": "2026-12-01",
+  "baseIndex": 38,
   "brainTrainingVideos": [
     {
       "id": "bt001",
@@ -533,6 +533,230 @@
       "videoId": "QWLldGwxyF0",
       "category": "shiritori_fill",
       "addedDate": "2026-10-26"
+    },
+    {
+      "id": "bt077",
+      "title": "第77回 仲間外れ文字探し",
+      "videoId": "zpCOTpdwZyo",
+      "category": "spot_the_difference",
+      "addedDate": "2026-10-27"
+    },
+    {
+      "id": "bt078",
+      "title": "第78回 十字漢字穴埋め",
+      "videoId": "1FN80es8wfg",
+      "category": "kanji_cross",
+      "addedDate": "2026-10-28"
+    },
+    {
+      "id": "bt079",
+      "title": "第79回 計算（足し算・引き算）",
+      "videoId": "7RAsr7LOmvs",
+      "category": "calculation",
+      "addedDate": "2026-10-29"
+    },
+    {
+      "id": "bt080",
+      "title": "第80回 並び替えクイズ",
+      "videoId": "MCNzrYBwMHk",
+      "category": "word_rearrange",
+      "addedDate": "2026-10-30"
+    },
+    {
+      "id": "bt081",
+      "title": "第81回 ことわざ穴埋めクイズ",
+      "videoId": "GyBg0_ZMEew",
+      "category": "proverb",
+      "addedDate": "2026-11-03"
+    },
+    {
+      "id": "bt082",
+      "title": "第82回 仲間外れクイズ",
+      "videoId": "DqUzPxhnjsU",
+      "category": "odd_one_out",
+      "addedDate": "2026-11-03"
+    },
+    {
+      "id": "bt083",
+      "title": "第83回 穴埋めしりとり",
+      "videoId": "0G8pOKteBZg",
+      "category": "shiritori_fill",
+      "addedDate": "2026-11-03"
+    },
+    {
+      "id": "bt084",
+      "title": "第84回 仲間外れ文字探し",
+      "videoId": "xduwOUZLI7g",
+      "category": "spot_the_difference",
+      "addedDate": "2026-11-03"
+    },
+    {
+      "id": "bt085",
+      "title": "第85回 十字漢字穴埋め",
+      "videoId": "o-y0t6_8RxE",
+      "category": "kanji_cross",
+      "addedDate": "2026-11-04"
+    },
+    {
+      "id": "bt086",
+      "title": "第86回 計算（足し算・引き算）",
+      "videoId": "53x4BBBDRnk",
+      "category": "calculation",
+      "addedDate": "2026-11-05"
+    },
+    {
+      "id": "bt087",
+      "title": "第87回 並び替えクイズ",
+      "videoId": "10a412Q18sk",
+      "category": "word_rearrange",
+      "addedDate": "2026-11-06"
+    },
+    {
+      "id": "bt088",
+      "title": "第88回 ことわざ穴埋めクイズ",
+      "videoId": "e90PO2fVcmU",
+      "category": "proverb",
+      "addedDate": "2026-11-17"
+    },
+    {
+      "id": "bt089",
+      "title": "第89回 仲間外れクイズ",
+      "videoId": "-ARyeRwkghc",
+      "category": "odd_one_out",
+      "addedDate": "2026-11-17"
+    },
+    {
+      "id": "bt090",
+      "title": "第90回 穴埋めしりとり",
+      "videoId": "eTpQrLbt17E",
+      "category": "shiritori_fill",
+      "addedDate": "2026-11-17"
+    },
+    {
+      "id": "bt091",
+      "title": "第91回 仲間外れ文字探し",
+      "videoId": "ddIuZDvG-sw",
+      "category": "spot_the_difference",
+      "addedDate": "2026-11-17"
+    },
+    {
+      "id": "bt092",
+      "title": "第92回 十字漢字穴埋め",
+      "videoId": "PHCmX4t6dvk",
+      "category": "kanji_cross",
+      "addedDate": "2026-11-17"
+    },
+    {
+      "id": "bt093",
+      "title": "第93回 計算（足し算・引き算）",
+      "videoId": "fC5CoVOTXE0",
+      "category": "calculation",
+      "addedDate": "2026-11-17"
+    },
+    {
+      "id": "bt094",
+      "title": "第94回 並び替えクイズ",
+      "videoId": "UcKyPrqwfVo",
+      "category": "word_rearrange",
+      "addedDate": "2026-11-17"
+    },
+    {
+      "id": "bt095",
+      "title": "第95回 ことわざ穴埋めクイズ",
+      "videoId": "rVTiRIWz5N0",
+      "category": "proverb",
+      "addedDate": "2026-11-17"
+    },
+    {
+      "id": "bt096",
+      "title": "第96回 仲間外れクイズ",
+      "videoId": "CIDR_VzWzcg",
+      "category": "odd_one_out",
+      "addedDate": "2026-11-17"
+    },
+    {
+      "id": "bt097",
+      "title": "第97回 穴埋めしりとり",
+      "videoId": "2Rf9ehAD0yc",
+      "category": "shiritori_fill",
+      "addedDate": "2026-11-17"
+    },
+    {
+      "id": "bt098",
+      "title": "第98回 仲間外れ文字探し",
+      "videoId": "kHSEZ13Dryg",
+      "category": "spot_the_difference",
+      "addedDate": "2026-11-17"
+    },
+    {
+      "id": "bt099",
+      "title": "第99回 十字漢字穴埋め",
+      "videoId": "vtHh0W3DsM0",
+      "category": "kanji_cross",
+      "addedDate": "2026-11-18"
+    },
+    {
+      "id": "bt100",
+      "title": "第100回 計算（足し算・引き算）",
+      "videoId": "N7msubPPp18",
+      "category": "calculation",
+      "addedDate": "2026-11-19"
+    },
+    {
+      "id": "bt101",
+      "title": "第101回 並び替えクイズ",
+      "videoId": "prbk_uQDjD4",
+      "category": "word_rearrange",
+      "addedDate": "2026-11-20"
+    },
+    {
+      "id": "bt102",
+      "title": "第102回 ことわざ穴埋めクイズ",
+      "videoId": "XK_LY3DSXjM",
+      "category": "proverb",
+      "addedDate": "2026-11-21"
+    },
+    {
+      "id": "bt103",
+      "title": "第103回 仲間外れクイズ",
+      "videoId": "SduznQ1m0D0",
+      "category": "odd_one_out",
+      "addedDate": "2026-11-22"
+    },
+    {
+      "id": "bt104",
+      "title": "第104回 穴埋めしりとり",
+      "videoId": "nMj4Vkq4J2E",
+      "category": "shiritori_fill",
+      "addedDate": "2026-11-23"
+    },
+    {
+      "id": "bt105",
+      "title": "第105回 仲間外れ文字探し",
+      "videoId": "yf5SU22Ya4g",
+      "category": "spot_the_difference",
+      "addedDate": "2026-11-24"
+    },
+    {
+      "id": "bt106",
+      "title": "第106回 十字漢字穴埋め",
+      "videoId": "HXYZrUHcqfY",
+      "category": "kanji_cross",
+      "addedDate": "2026-11-25"
+    },
+    {
+      "id": "bt107",
+      "title": "第107回 計算（足し算・引き算）",
+      "videoId": "OtZyF_i4CLo",
+      "category": "calculation",
+      "addedDate": "2026-11-27"
+    },
+    {
+      "id": "bt108",
+      "title": "第108回 並び替えクイズ",
+      "videoId": "2qgwTmjcggA",
+      "category": "word_rearrange",
+      "addedDate": "2026-11-28"
     }
   ]
 }
