@@ -1,6 +1,6 @@
 {
-  "baseDate": "2026-12-17",
-  "baseIndex": 54,
+  "baseDate": "2026-12-27",
+  "baseIndex": 64,
   "brainTrainingVideos": [
     {
       "id": "bt001",
@@ -855,6 +855,104 @@
       "videoId": "6O7iHuFV9tA",
       "category": "word_rearrange",
       "addedDate": "2026-12-14"
+    },
+    {
+      "id": "bt123",
+      "title": "第123回 ことわざ穴埋めクイズ",
+      "videoId": "fBXKkchRMqE",
+      "category": "proverb",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt124",
+      "title": "第124回 仲間外れクイズ",
+      "videoId": "C4riZyONNZk",
+      "category": "odd_one_out",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt125",
+      "title": "第125回 穴埋めしりとり",
+      "videoId": "4WV3rOkKi30",
+      "category": "shiritori_fill",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt126",
+      "title": "第126回 仲間外れ文字探し",
+      "videoId": "thDR4_P-nUI",
+      "category": "spot_the_difference",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt127",
+      "title": "第127回 十字漢字穴埋め",
+      "videoId": "3EEG4-2SyII",
+      "category": "kanji_cross",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt128",
+      "title": "第128回 計算（足し算・引き算）",
+      "videoId": "XadEaOb4fF4",
+      "category": "calculation",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt129",
+      "title": "第129回 並び替えクイズ",
+      "videoId": "6-YIljTr0pM",
+      "category": "word_rearrange",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt130",
+      "title": "第130回 ことわざ穴埋めクイズ",
+      "videoId": "8Q1VlhqNsgY",
+      "category": "proverb",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt131",
+      "title": "第131回 仲間外れクイズ",
+      "videoId": "TMJccvcYF0M",
+      "category": "odd_one_out",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt132",
+      "title": "第132回 穴埋めしりとり",
+      "videoId": "Gb4KBa3suN0",
+      "category": "shiritori_fill",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt133",
+      "title": "第133回 仲間外れ文字探し",
+      "videoId": "O2G6YZUhBJg",
+      "category": "spot_the_difference",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt134",
+      "title": "第134回 十字漢字穴埋め",
+      "videoId": "KJZXI-3dgWU",
+      "category": "kanji_cross",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt135",
+      "title": "第135回 計算（足し算・引き算）",
+      "videoId": "e26t0tUSaCI",
+      "category": "calculation",
+      "addedDate": "2026-12-27"
+    },
+    {
+      "id": "bt136",
+      "title": "第136回 並び替えクイズ",
+      "videoId": "obTcJRjDlZk",
+      "category": "word_rearrange",
+      "addedDate": "2026-12-27"
     }
   ]
 }
